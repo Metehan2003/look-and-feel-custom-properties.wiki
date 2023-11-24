@@ -15,8 +15,8 @@ https://github.com/KaanKalmi/look-and-feel-living-styleguide/commit/c77cec4bec28
 https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/c77cec4bec28da8d63a5b0cb7508b71b7c6fd679/index.html#L29-L48
 
 
-![image](https://github.com/Metehan2003/look-and-feel-custom-properties/assets/144008559/32e2f7f8-5111-4662-b35e-2c7808de3b43)
-
+[![image](https://github.com/Metehan2003/look-and-feel-custom-properties/assets/144008559/32e2f7f8-5111-4662-b35e-2c7808de3b43)
+](https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/8639b188182a23f4c428708cb70099a4c0c4206c/css/01color.css#L7-L15)
 
 
 
