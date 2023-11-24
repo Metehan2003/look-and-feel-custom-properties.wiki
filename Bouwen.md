@@ -10,7 +10,7 @@ https://github.com/KaanKalmi/look-and-feel-living-styleguide/commit/c77cec4bec28
 
 ![image](https://github.com/Metehan2003/look-and-feel-custom-properties/assets/144008559/5b2597ea-b96a-45f8-9d53-33f67b23f2f3)
 
-- Ik heb de  css code korter gemaakt door een extra class bij de divjes te zetten in de html: color_blocks (DRY principe)
+- Ik heb de  css code korter gemaakt door een extra class bij de divjes te zetten in de html: color_blocks en de class gebruikt in de css(DRY principe)
 
 https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/c77cec4bec28da8d63a5b0cb7508b71b7c6fd679/index.html#L29-L48
 
